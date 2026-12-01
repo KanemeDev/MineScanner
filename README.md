@@ -21,14 +21,16 @@ To run it:
 cp .env.example .env
 nano .env  # Set webhook if you use one
 pip install -r requirements.txt
-sudo py main.py -ip 127.80.*.* -t 50 -p 25560-25590 -w True
+sudo py main.py -ip 127.80.*.* -p 25560-25590 -w True
 
 -ip = your ip range with * instead of 0
 exemple: 127.80.0.0/16 -> 127.80.*.*
 
--t = the number of threads (default: 50)
+-t = max simultaneous connections (default: 2000)
 
--p = port range (default: 25560-25580)
+-timeout = TCP connect timeout in seconds (default: 1.0)
+
+-p = port range, inclusive (default: 25560-25580, full scan: 1-65535)
 
 -w = webhook result file sender (default: False)
 # Set webhook in .env file.
