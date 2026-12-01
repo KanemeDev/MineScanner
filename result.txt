@@ -1,1 +1,6 @@
-127.0.0.1:25565 | Players: 0/20 | Version: 1.8.9 | Motd: A Minecraft Server
+163.5.143.16:25580 | Players: 0/20 | Version: Purpur 26.2 | MOTD: SkyCubs - Survie privée
+
+163.5.143.16:25565 | Players: 4/500 | Version: Purpur 26.1.2 | MOTD: SkyCubs 26.1.2 » Skyblock [Métiers, Quêtes, etc...] Play.SkyCubs.fr » Rejoignez-nous dès maintenant !
+
+163.5.143.16:25570 | Players: 0/50 | Version: Purpur 26.1.2 | MOTD: SkyCubs 26.1.2 | › SkyBlock ‹ ⚠Maintenance en cours | Le Staff travaille
+
